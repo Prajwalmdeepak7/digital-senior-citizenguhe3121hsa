@@ -1,0 +1,99 @@
+.welcome-screen {
+    background: linear-gradient(170deg, var(--color-primary-lighter) 0%, var(--color-bg) 40%);
+    align-items: center;
+    justify-content: center;
+    padding: var(--space-lg);
+    text-align: center;
+    min-height: 100dvh;
+}
+
+.welcome-content {
+    max-width: var(--max-width);
+    width: 100%;
+}
+
+.welcome-icon {
+    margin-bottom: var(--space-lg);
+}
+
+.welcome-section {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+}
+
+.welcome-title {
+    font-size: var(--font-size-3xl);
+    color: var(--color-primary-dark);
+    margin-bottom: var(--space-xs);
+}
+
+.welcome-subtitle {
+    font-size: var(--font-size-lg);
+    color: var(--color-text-secondary);
+    line-height: 1.5;
+    margin-bottom: var(--space-lg);
+}
+
+.welcome-form {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+    margin-top: var(--space-md);
+}
+
+.welcome-label {
+    font-size: var(--font-size-lg);
+    font-weight: var(--font-weight-medium);
+    text-align: left;
+    color: var(--color-text);
+}
+
+.welcome-input {
+    width: 100%;
+    min-height: var(--button-height);
+    padding: var(--space-sm) var(--space-md);
+    font-size: var(--font-size-lg);
+    border: 2px solid var(--color-border);
+    border-radius: var(--radius-md);
+    background: var(--color-bg-card);
+    color: var(--color-text);
+    transition: border-color var(--transition-fast);
+}
+
+.welcome-input:focus {
+    outline: none;
+    border-color: var(--color-primary);
+    box-shadow: var(--shadow-glow);
+}
+
+.welcome-input::placeholder {
+    color: var(--color-text-muted);
+}
+
+.welcome-promises {
+    text-align: left;
+    margin-top: var(--space-md);
+}
+
+.welcome-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+}
+
+.welcome-list li {
+    font-size: var(--font-size-body);
+    color: var(--color-text-secondary);
+    line-height: 1.5;
+}
+
+.welcome-footer {
+    margin-top: var(--space-xl);
+}
+
+.welcome-footer-text {
+    font-size: var(--font-size-sm);
+    color: var(--color-text-muted);
+}

@@ -1,0 +1,146 @@
+.sim-camera {
+    background: #000;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.sim-camera-viewfinder {
+    flex: 1;
+    position: relative;
+    overflow: hidden;
+}
+
+.sim-camera-flash {
+    position: absolute;
+    inset: 0;
+    background: white;
+    z-index: 10;
+    animation: flash-animation 0.2s ease-out;
+}
+
+@keyframes flash-animation {
+    from {
+        opacity: 1;
+    }
+
+    to {
+        opacity: 0;
+    }
+}
+
+.sim-camera-ui-overlay {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+}
+
+.sim-camera-grid {
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+.grid-line {
+    position: absolute;
+    background: rgba(255, 255, 255, 0.3);
+}
+
+.line-h {
+    top: 33%;
+    left: 0;
+    right: 0;
+    height: 1px;
+    box-shadow: 0 33% 0 rgba(255, 255, 255, 0.3);
+}
+
+.line-v {
+    left: 33%;
+    top: 0;
+    bottom: 0;
+    width: 1px;
+    box-shadow: 33% 0 0 rgba(255, 255, 255, 0.3);
+}
+
+.sim-camera-controls {
+    height: 120px;
+    background: rgba(0, 0, 0, 0.8);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding-bottom: 20px;
+}
+
+.sim-shutter {
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+    border: 4px solid white;
+    background: none;
+    padding: 4px;
+    position: relative;
+    cursor: pointer;
+}
+
+.shutter-inner {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    background: white;
+}
+
+.sim-camera-gallery-thumb {
+    width: 44px;
+    height: 44px;
+    border-radius: 8px;
+    background: #333;
+    border: 2px solid #fff;
+}
+
+.sim-camera-switch {
+    background: rgba(255, 255, 255, 0.2);
+    border: none;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    color: white;
+    font-size: 20px;
+}
+
+/* Messaging Refinements */
+.sim-msg-bubble {
+    padding: 12px 16px;
+    border-radius: 20px;
+    margin: 8px 0;
+    max-width: 80%;
+    font-size: 16px;
+}
+
+.sim-msg-user {
+    background: var(--color-secondary);
+    color: white;
+    align-self: flex-end;
+    border-bottom-right-radius: 4px;
+}
+
+.sim-msg-input-box {
+    background: #f0f0f0;
+    padding: 12px;
+    border-radius: 24px;
+    flex: 1;
+    color: #888;
+    margin-right: 12px;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+}
+
+.typing-cursor {
+    animation: blink 1s infinite;
+}
+
+@keyframes blink {
+    50% {
+        opacity: 0;
+    }
+}

@@ -1,0 +1,117 @@
+.journey-screen {
+    padding-bottom: 100px;
+}
+
+.journey-header {
+    padding: var(--space-xl) var(--space-md) var(--space-lg);
+    text-align: center;
+    background: linear-gradient(170deg, var(--color-primary-lighter) 0%, var(--color-bg) 100%);
+}
+
+.journey-title {
+    font-size: var(--font-size-2xl);
+    color: var(--color-primary-dark);
+}
+
+.journey-subtitle {
+    font-size: var(--font-size-body);
+    margin-top: var(--space-xs);
+}
+
+.journey-path {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+    padding: var(--space-md);
+    max-width: var(--max-width);
+    margin: 0 auto;
+}
+
+.journey-card {
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+    padding: var(--space-md);
+    text-align: left;
+    width: 100%;
+    border: 2px solid var(--color-border-light);
+    cursor: pointer;
+}
+
+.journey-card-done {
+    border-color: var(--color-success);
+    background: var(--color-success-light);
+}
+
+.journey-card-current {
+    border-color: var(--color-primary);
+    box-shadow: var(--shadow-glow);
+}
+
+.journey-card-locked {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.journey-card-locked:hover {
+    transform: none;
+    box-shadow: var(--shadow-sm);
+}
+
+.journey-card-emoji {
+    width: 52px;
+    height: 52px;
+    border-radius: var(--radius-md);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    flex-shrink: 0;
+}
+
+.journey-card-body {
+    flex: 1;
+    min-width: 0;
+}
+
+.journey-card-day {
+    font-size: 13px;
+    font-weight: var(--font-weight-semibold);
+    color: var(--color-text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.journey-card-title {
+    font-family: var(--font-heading);
+    font-size: var(--font-size-body);
+    font-weight: var(--font-weight-semibold);
+    color: var(--color-text);
+    margin-top: 2px;
+}
+
+.journey-card-sub {
+    font-size: var(--font-size-sm);
+    color: var(--color-text-muted);
+    margin-top: 2px;
+}
+
+.journey-card-right {
+    flex-shrink: 0;
+}
+
+.journey-card-lock {
+    font-size: 24px;
+    opacity: 0.5;
+}
+
+.journey-complete {
+    padding: var(--space-lg) var(--space-md);
+    max-width: var(--max-width);
+    margin: 0 auto;
+}
+
+.journey-footer {
+    text-align: center;
+    padding: var(--space-md);
+}

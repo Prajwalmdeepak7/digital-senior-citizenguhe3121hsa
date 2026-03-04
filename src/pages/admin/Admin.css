@@ -1,0 +1,120 @@
+.admin-screen {
+    padding-bottom: 40px;
+}
+
+.admin-header {
+    padding: var(--space-xl) var(--space-md) var(--space-lg);
+    background: linear-gradient(170deg, var(--color-secondary-light) 0%, var(--color-bg) 100%);
+    text-align: center;
+}
+
+.admin-header h1 {
+    font-size: var(--font-size-2xl);
+}
+
+.admin-tabs {
+    display: flex;
+    padding: 0 var(--space-md);
+    gap: var(--space-xs);
+    border-bottom: 1px solid var(--color-border-light);
+    overflow-x: auto;
+}
+
+.admin-tab {
+    padding: var(--space-sm) var(--space-md);
+    border: none;
+    background: none;
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-weight-medium);
+    color: var(--color-text-muted);
+    cursor: pointer;
+    border-bottom: 3px solid transparent;
+    white-space: nowrap;
+    transition: all var(--transition-fast);
+}
+
+.admin-tab-active {
+    color: var(--color-secondary);
+    border-bottom-color: var(--color-secondary);
+    font-weight: var(--font-weight-semibold);
+}
+
+.admin-content {
+    padding: var(--space-lg) var(--space-md);
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* Analytics */
+.analytics-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-sm);
+}
+
+.analytics-card {
+    background: var(--color-bg-card);
+    border: 1px solid var(--color-border-light);
+    border-radius: var(--radius-md);
+    padding: var(--space-md);
+    text-align: center;
+}
+
+.analytics-number {
+    font-size: var(--font-size-2xl);
+    font-weight: var(--font-weight-bold);
+    color: var(--color-secondary);
+}
+
+.analytics-label {
+    font-size: 13px;
+    color: var(--color-text-muted);
+    margin-top: 4px;
+}
+
+/* Event log */
+.event-log {
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+.event-row {
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+    padding: var(--space-xs) 0;
+    border-bottom: 1px solid var(--color-border-light);
+    font-size: 13px;
+}
+
+.event-name {
+    font-weight: var(--font-weight-medium);
+    color: var(--color-text);
+    flex: 1;
+}
+
+.event-detail {
+    color: var(--color-secondary);
+    font-weight: var(--font-weight-medium);
+}
+
+.event-time {
+    color: var(--color-text-muted);
+    font-size: 12px;
+}
+
+/* Lesson editor */
+.form-group {
+    margin-bottom: var(--space-md);
+}
+
+.form-group label {
+    display: block;
+    font-weight: var(--font-weight-semibold);
+    margin-bottom: var(--space-xs);
+    font-size: var(--font-size-sm);
+}
+
+.form-group textarea {
+    resize: vertical;
+}

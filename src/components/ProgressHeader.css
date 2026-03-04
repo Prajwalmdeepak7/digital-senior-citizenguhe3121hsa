@@ -1,0 +1,99 @@
+.progress-header {
+    padding: var(--space-md) var(--space-md) var(--space-sm);
+    background: var(--color-bg-elevated);
+    border-bottom: 1px solid var(--color-border-light);
+}
+
+.progress-header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--space-xs);
+}
+
+.progress-header-day {
+    font-family: var(--font-heading);
+    font-weight: var(--font-weight-semibold);
+    font-size: var(--font-size-sm);
+    color: var(--color-primary);
+}
+
+.progress-header-streak {
+    font-size: 14px;
+    color: var(--color-accent);
+    font-weight: var(--font-weight-medium);
+}
+
+/* Step indicators */
+.step-indicators {
+    display: flex;
+    justify-content: space-between;
+    margin-top: var(--space-md);
+    padding: 0 var(--space-xs);
+}
+
+.step-dot {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    flex: 1;
+    position: relative;
+}
+
+.step-dot::after {
+    content: '';
+    position: absolute;
+    top: 14px;
+    left: 55%;
+    width: 90%;
+    height: 2px;
+    background: var(--color-border-light);
+}
+
+.step-dot:last-child::after {
+    display: none;
+}
+
+.step-done::after {
+    background: var(--color-primary);
+}
+
+.step-dot-circle {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    font-weight: var(--font-weight-semibold);
+    background: var(--color-border-light);
+    color: var(--color-text-muted);
+    position: relative;
+    z-index: 1;
+    transition: all var(--transition-normal);
+}
+
+.step-done .step-dot-circle {
+    background: var(--color-primary);
+    color: white;
+}
+
+.step-active .step-dot-circle {
+    background: var(--color-primary);
+    color: white;
+    box-shadow: var(--shadow-glow);
+    transform: scale(1.15);
+}
+
+.step-dot-label {
+    font-size: 11px;
+    color: var(--color-text-muted);
+    font-weight: var(--font-weight-medium);
+}
+
+.step-active .step-dot-label {
+    color: var(--color-primary);
+    font-weight: var(--font-weight-semibold);
+}
